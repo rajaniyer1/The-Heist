@@ -13,6 +13,12 @@ A Unity first-person sci-fi game where players steal data orbs while avoiding se
 ## Tech Stack
 - Unity / C#
 
+## My Role / What I Built
+- Designed and implemented core gameplay systems including player movement, AI behavior, and progression logic
+- Built drone AI pursuit and difficulty scaling system
+- Implemented physics-based interaction systems and game state management
+
+
 
 ## Full Details
 
