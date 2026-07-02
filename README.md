@@ -22,7 +22,7 @@ A Unity first-person sci-fi game where players steal data orbs while avoiding se
 
 ---
 
-## Full Details
+# Full Details
 
 **The Heist** is a first-person sci-fi action and collection game built in **Unity using C#**. Set inside a futuristic neon city, players infiltrate a secured area and collect energy orbs in order to unlock a high-security vault portal while avoiding increasingly aggressive security drones.
 
